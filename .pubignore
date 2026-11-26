@@ -1,0 +1,23 @@
+# When this file exists, pub ignores .gitignore for this directory, so the
+# relevant .gitignore entries are repeated here.
+.dart_tool/
+.packages
+build/
+pubspec.lock
+doc/api/
+.env*
+
+# IDE / OS files
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+.DS_Store
+
+# README images are served from GitHub (raw.githubusercontent.com), so they
+# don't need to be shipped in the package.
+assets/
+
+# Repository-only files
+.github/

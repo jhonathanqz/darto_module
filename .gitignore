@@ -27,3 +27,11 @@ doc/api/
 
 .flutter-plugins
 .flutter-plugins-dependencies
+
+# IDE files
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+.DS_Store
